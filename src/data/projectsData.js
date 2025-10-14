@@ -1,4 +1,3 @@
-
 import image from "../assets/svg/projects/capture6.jpg";
 import image1 from "../assets/svg/projects/Capture.PNG";
 import image2 from "../assets/svg/projects/Capture2.PNG";
@@ -7,14 +6,25 @@ import image4 from "../assets/svg/projects/Capture4.PNG";
 import image5 from "../assets/svg/projects/capture6.jpg";
 import image6 from "../assets/svg/projects/image10.png";
 
-
 export const projectsData = [
   {
     id: 1,
     projectName: "Delishia",
     projectDesc:
       "delishia a Recipe Finder is a full-stack MERN (MongoDB, Express, React, Node.js) web application that allows users to search and save recipes. The app also allows users to add recipe ingredients to a shopping cart and either order groceries or email a shopping list.",
-    tags: ["React", "NodeJs", "Express", "Graphql", "CSS", "Bootstrap", "Apollo", "Stripe", "JWT", "Redux", "MongoDB"],
+    tags: [
+      "React",
+      "NodeJs",
+      "Express",
+      "Graphql",
+      "CSS",
+      "Bootstrap",
+      "Apollo",
+      "Stripe",
+      "JWT",
+      "Redux",
+      "MongoDB",
+    ],
     code: "https://github.com/fatimazahra199/MERN_STACKP",
     demo: "https://delishia-app.vercel.app/",
     image: image6,
@@ -35,7 +45,7 @@ export const projectsData = [
     projectDesc: "",
     tags: ["React", "CSS", "Tailwind", "Redux"],
     code: "https://github.com/fatimazahra199/ToDoList-Redux",
-    demo: "",
+    demo: "https://todolist-tawny-beta-55.vercel.app/",
     image: image4,
   },
   {
@@ -55,8 +65,7 @@ export const projectsData = [
       "This app allows users to browse and search for movies, view details about each movie using React and React Router.",
     tags: ["React", "React-router", "react-bootstrap"],
     code: "https://github.com/fatimazahra199/my-MovieApp_router/tree/master/src",
-    demo: "",
+    demo: "https://my-movie-app-router.vercel.app/",
     image: image3,
   },
 ];
-
