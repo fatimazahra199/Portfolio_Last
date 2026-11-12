@@ -1,6 +1,6 @@
 export const aboutData = {
     title: "Who I am",
-    description1: "Hello! My name is Fatima Zahra Faryat. I'm an aspiring web developer based in Morocco.",
-    description2: "I hold a dual Bachelor's degree in Mathematics and Computer Science, and I'm driven by a passion for technology and innovation.With a solid understanding of both front-end and back-end development, as well as UX/UI design.. I have a deep understanding of the intricacies of user interface and user experience, and I use my skills to create web applications and responsive websites that are optimized for speed, accessibility, and user engagement.!",
+    description1: "Hello! I'm Fatima Zahra Faryat, a JavaScript Developer based in Morocco with an academic background in Mathematics and Computer Science.",
+    description2: "With training in Full-Stack JavaScript development and experience teaching web development, I enjoy turning ideas into practical, user-friendly web applications. I work with technologies across the MERN stack and have a strong interest in problem-solving, clean code, and creating responsive user experiences. I'm always eager to learn, explore new technologies, and take on challenges that help me grow as a developer.",
     image: 2
 }

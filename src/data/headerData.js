@@ -1,4 +1,4 @@
-import resume from "../assets/pdf/myCv.pdf";
+import resume from "../assets/pdf/Fatima_Zahra_Faryat_CV_Developpeuse_Web_Junior.pdf";
 import profile from "../assets/png/profile_me.png";
 
 export const headerData = {

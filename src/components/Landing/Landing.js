@@ -22,17 +22,16 @@ function Landing() {
             borderRadius: '30px',
             textTransform: 'inherit',
             textDecoration: 'none',
-            width: '150px',
+            width: '160px',
             fontSize: '1rem',
             fontWeight: '500',
             height: '50px',
             fontFamily: 'var(--primaryFont)',
-            border: `3px solid ${theme.primary}`,
-            transition: '100ms ease-out',
+            border: `2px solid ${theme.primary}`,
+            transition: '150ms ease-out',
             '&:hover': {
-                backgroundColor: theme.tertiary,
+                backgroundColor: theme.primary,
                 color: theme.secondary,
-                border: `3px solid ${theme.tertiary}`,
             },
             [t.breakpoints.down('sm')]: {
                 width: '180px',
@@ -44,17 +43,19 @@ function Landing() {
             borderRadius: '30px',
             textTransform: 'inherit',
             textDecoration: 'none',
-            width: '150px',
+            width: '160px',
             height: '50px',
             fontSize: '1rem',
             fontWeight: '500',
             fontFamily: 'var(--primaryFont)',
-            border: `3px solid ${theme.primary}`,
-            transition: '100ms ease-out',
+            border: `2px solid ${theme.primary}`,
+            boxShadow: `4px 4px 0 ${theme.tertiary}`,
+            transition: '150ms ease-out',
             '&:hover': {
-                backgroundColor: theme.secondary,
-                color: theme.tertiary,
-                border: `3px solid ${theme.tertiary}`,
+                backgroundColor: theme.primary,
+                color: theme.secondary,
+                transform: 'translate(2px, 2px)',
+                boxShadow: `2px 2px 0 ${theme.tertiary}`,
             },
             [t.breakpoints.down('sm')]: {
                 display: 'none',
@@ -65,114 +66,108 @@ function Landing() {
     const classes = useStyles();
 
     return (
-      <div className="landing">
-        <div
-          className="landing--container"
-          style={{ backgroundColor: theme.background }}
-        >
+      <div className="landing" style={{ backgroundColor: theme.background }}>
+        <div className="landing--container">
+          {/* decorative shapes */}
           <div
-            className="landing--container-left"
+            className="landing--blob"
             style={{ backgroundColor: theme.primary }}
-          >
-            <div className="lcl--content">
+          ></div>
+          <div
+            className="landing--ring"
+            style={{ borderColor: theme.primary }}
+          ></div>
+
+          <div className="landing--content" style={{ color: theme.tertiary }}>
+            <h6
+              className="landing--title"
+              style={{
+                color: theme.primary,
+                borderColor: theme.primary,
+                backgroundColor: theme.secondary,
+              }}
+            >
+              {headerData.title}
+            </h6>
+            <h1>{headerData.name}</h1>
+            <p>{headerData.desciption}</p>
+
+            <div className="landing--buttons">
+              {headerData.resumePdf && (
+                <a
+                  href={headerData.resumePdf}
+                  download="resume"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Button className={classes.resumeBtn}>Download CV</Button>
+                </a>
+              )}
+              <NavLink
+                to="/#contacts"
+                smooth={true}
+                spy="true"
+                duration={2000}
+              >
+                <Button className={classes.contactBtn}>Contact</Button>
+              </NavLink>
+            </div>
+
+            <div className="landing--socials">
               {socialsData.linkedIn && (
-                <a href={socialsData.linkedIn} target="_blank" rel="noreferrer">
+                <a
+                  href={socialsData.linkedIn}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="landing--social-link"
+                  style={{
+                    color: theme.primary,
+                    borderColor: theme.primary,
+                  }}
+                >
                   <FaLinkedin
                     className="landing--social"
-                    style={{ color: theme.secondary }}
                     aria-label="LinkedIn"
                   />
                 </a>
               )}
               {socialsData.github && (
-                <a href={socialsData.github} target="_blank" rel="noreferrer">
+                <a
+                  href={socialsData.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="landing--social-link"
+                  style={{
+                    color: theme.primary,
+                    borderColor: theme.primary,
+                  }}
+                >
                   <FaGithub
                     className="landing--social"
-                    style={{ color: theme.secondary }}
                     aria-label="GitHub"
                   />
                 </a>
               )}
-              {/* {socialsData.twitter && (
-                            <a
-                                href={socialsData.twitter}
-                                target='_blank'
-                                rel='noreferrer'
-                            >
-                                <FaTwitter
-                                    className='landing--social'
-                                    style={{ color: theme.secondary }}
-                                    aria-label='Twitter'
-                                />
-                            </a>
-                        )}
-                        {socialsData.youtube && (
-                            <a
-                                href={socialsData.youtube}
-                                target='_blank'
-                                rel='noreferrer'
-                            >
-                                <FaYoutube
-                                    className='landing--social'
-                                    style={{ color: theme.secondary }}
-                                    aria-label='YouTube'
-                                />
-                            </a>
-                        )}
-                        {socialsData.blogger && (
-                            <a
-                                href={socialsData.blogger}
-                                target='_blank'
-                                rel='noreferrer'
-                            >
-                                <FaBlogger
-                                    className='landing--social'
-                                    style={{ color: theme.secondary }}
-                                    aria-label='Blogger'
-                                />
-                            </a>
-                        )} */}
             </div>
           </div>
-          <img
-            src={headerData.image}
-            alt=""
-            className="landing--img"
-            style={{
-              opacity: `${drawerOpen ? "0" : "1"}`,
-              borderColor: theme.secondary,
-            }}
-          />
-          <div
-            className="landing--container-right"
-            style={{ backgroundColor: theme.secondary }}
-          >
-            <div className="lcr--content" style={{ color: theme.tertiary }}>
-              <h6>{headerData.title}</h6>
-              <h1>{headerData.name}</h1>
-              <p>{headerData.desciption}</p>
 
-              <div className="lcr-buttonContainer">
-                {headerData.resumePdf && (
-                  <a
-                    href={headerData.resumePdf}
-                    download="resume"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <Button className={classes.resumeBtn}>Download CV</Button>
-                  </a>
-                )}
-                <NavLink
-                  to="/#contacts"
-                  smooth={true}
-                  spy="true"
-                  duration={2000}
-                >
-                  <Button className={classes.contactBtn}>Contact</Button>
-                </NavLink>
-              </div>
-            </div>
+          <div
+            className="landing--img-wrap"
+            style={{ opacity: `${drawerOpen ? "0" : "1"}` }}
+          >
+            <div
+              className="landing--img-back"
+              style={{ borderColor: theme.primary }}
+            ></div>
+            <img
+              src={headerData.image}
+              alt=""
+              className="landing--img"
+              style={{
+                borderColor: theme.secondary,
+                boxShadow: `12px 12px 0 ${theme.primary}`,
+              }}
+            />
           </div>
         </div>
       </div>
