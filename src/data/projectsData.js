@@ -23,7 +23,6 @@ export const projectsData = [
       "Apollo",
       "Stripe",
       "JWT",
-      "Redux",
       "MongoDB",
     ],
     code: "https://github.com/fatimazahra199/Recipe_app_front",
