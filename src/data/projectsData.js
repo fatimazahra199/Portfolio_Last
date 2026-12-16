@@ -26,7 +26,7 @@ export const projectsData = [
       "Redux",
       "MongoDB",
     ],
-    code: "https://github.com/fatimazahra199/MERN_STACKP",
+    code: "https://github.com/fatimazahra199/Recipe_app_front",
     demo: "https://delishia-app.vercel.app/",
     image: image6,
   },
